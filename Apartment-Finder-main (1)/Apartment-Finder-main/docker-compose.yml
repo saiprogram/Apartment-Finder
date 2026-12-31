@@ -1,5 +1,0 @@
-services:
-  scraper:
-    build: .
-    volumes:
-      - ./output:/app/output
