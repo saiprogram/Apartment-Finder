@@ -76,6 +76,9 @@ To start using Docker, you'll need to install the application, this can be found
 
 Afterwards, once installed, you'll need to launch the application in the background, once running you'll need to build the environment.
 
+
+Project from Github UMN, migrated over to personal Github
+
 ```powershell
 docker compose up --build
 ```
